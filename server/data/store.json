@@ -1,0 +1,1588 @@
+{
+  "standingCrops": [
+    {
+      "id": "sc-1",
+      "farmerId": "f-1",
+      "farmerUserId": "u-farmer-1",
+      "farmName": "Gowda Green Farms",
+      "cropKey": "tomato",
+      "title": "Heirloom Farm Tomatoes (Standing Lot)",
+      "category": "vegetables",
+      "estimatedYieldKg": 600,
+      "reservedKg": 120,
+      "pricePerKg": 24,
+      "mandiPricePerKg": 32,
+      "expectedHarvestDate": "2026-12-08",
+      "village": "Devanahalli",
+      "district": "Bengaluru Rural",
+      "status": "ready_for_harvest"
+    },
+    {
+      "id": "sc-2",
+      "farmerId": "f-1",
+      "farmerUserId": "u-farmer-1",
+      "farmName": "Gowda Green Farms",
+      "cropKey": "beans",
+      "title": "Tender Green Beans (Week 1 Harvest)",
+      "category": "vegetables",
+      "estimatedYieldKg": 320,
+      "reservedKg": 0,
+      "pricePerKg": 37,
+      "mandiPricePerKg": 45,
+      "expectedHarvestDate": "2026-12-09",
+      "village": "Devanahalli",
+      "district": "Bengaluru Rural",
+      "status": "ready_for_harvest"
+    },
+    {
+      "id": "sc-3",
+      "farmerId": "f-2",
+      "farmerUserId": "u-farmer-2",
+      "farmName": "Lakshmi Organics",
+      "cropKey": "carrot",
+      "title": "Organic Sweet Carrots (Week 2 Lot)",
+      "category": "vegetables",
+      "estimatedYieldKg": 450,
+      "reservedKg": 80,
+      "pricePerKg": 29,
+      "mandiPricePerKg": 35,
+      "expectedHarvestDate": "2026-12-14",
+      "village": "Hoskote",
+      "district": "Bengaluru Rural",
+      "status": "growing"
+    },
+    {
+      "id": "sc-4",
+      "farmerId": "f-5",
+      "farmerUserId": "u-farmer-5",
+      "farmName": "Shetty Coconut Grove",
+      "cropKey": "coconut",
+      "title": "Tender Coconuts (Week 2 Batch)",
+      "category": "fruits",
+      "estimatedYieldKg": 700,
+      "reservedKg": 0,
+      "pricePerKg": 25,
+      "mandiPricePerKg": 32,
+      "expectedHarvestDate": "2026-12-16",
+      "village": "Nelamangala",
+      "district": "Bengaluru Rural",
+      "status": "growing"
+    },
+    {
+      "id": "sc-5",
+      "farmerId": "f-3",
+      "farmerUserId": "u-farmer-3",
+      "farmName": "Patil Millet Collective",
+      "cropKey": "ragi",
+      "title": "Finger Millet / Ragi (Week 3 Lot)",
+      "category": "grains",
+      "estimatedYieldKg": 1200,
+      "reservedKg": 0,
+      "pricePerKg": 32,
+      "mandiPricePerKg": 38,
+      "expectedHarvestDate": "2026-12-21",
+      "village": "Doddaballapur",
+      "district": "Bengaluru Rural",
+      "status": "growing"
+    },
+    {
+      "id": "sc-6",
+      "farmerId": "f-4",
+      "farmerUserId": "u-farmer-4",
+      "farmName": "Savitha Fresh Produce",
+      "cropKey": "mango",
+      "title": "Alphonso Orchard Harvest (Week 4 Lot)",
+      "category": "fruits",
+      "estimatedYieldKg": 800,
+      "reservedKg": 0,
+      "pricePerKg": 76,
+      "mandiPricePerKg": 90,
+      "expectedHarvestDate": "2026-12-28",
+      "village": "Anekal",
+      "district": "Bengaluru Urban",
+      "status": "growing"
+    }
+  ],
+  "preBookings": [
+    {
+      "id": "pb-1",
+      "bookingNo": "PB-2001",
+      "standingCropId": "sc-1",
+      "farmerId": "f-1",
+      "farmerUserId": "u-farmer-1",
+      "buyerId": "u-buyer-1",
+      "quantityKg": 120,
+      "pricePerKg": 24,
+      "mandiPricePerKg": 32,
+      "grossAmount": 2880,
+      "platformFeePct": 2.5,
+      "platformFeeAmount": 72,
+      "farmerNetPayout": 2808,
+      "escrowState": "advance_held",
+      "farmGateOtp": "4821",
+      "expectedHarvestAt": "2026-12-08",
+      "releasedAt": null,
+      "createdAt": "2026-12-03T11:25:44.189Z"
+    }
+  ],
+  "escrowMilestones": [
+    {
+      "id": "pb-1-m20",
+      "preBookingId": "pb-1",
+      "milestoneType": "advance_20",
+      "percentage": 20,
+      "amount": 576,
+      "status": "held",
+      "fundedAt": "2026-12-03T11:25:44.189Z",
+      "releasedAt": null,
+      "feeDeducted": 0,
+      "netToFarmer": 0
+    },
+    {
+      "id": "pb-1-m80",
+      "preBookingId": "pb-1",
+      "milestoneType": "final_80",
+      "percentage": 80,
+      "amount": 2304,
+      "status": "pending",
+      "fundedAt": null,
+      "releasedAt": null,
+      "feeDeducted": 0,
+      "netToFarmer": 0
+    }
+  ],
+  "growthUpdates": [
+    {
+      "id": "gu-1",
+      "standingCropId": "sc-3",
+      "farmerId": "f-2",
+      "photoUrl": "/images/agritech-hero-cinematic.jpg",
+      "ripenessPct": 82,
+      "healthStatus": "healthy",
+      "note": "Uniform carrot foliage and deep orange root growth confirmed ahead of harvest.",
+      "daysToHarvest": 11,
+      "isSevenDayCheck": false,
+      "createdAt": "2026-12-03T11:25:44.189Z"
+    }
+  ],
+  "platformState": {
+    "users": [
+      {
+        "id": "u-farmer-1",
+        "role": "farmer",
+        "name": "Ramesh Gowda",
+        "email": "ramesh@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 98860 11223",
+        "language": "kn",
+        "createdAt": "2026-01-12T06:20:00.000Z",
+        "avatarPrompt": "Indian male farmer in his 40s smiling in a green field, portrait"
+      },
+      {
+        "id": "u-farmer-2",
+        "role": "farmer",
+        "name": "Lakshmi Devi",
+        "email": "lakshmi@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 98450 44556",
+        "language": "kn",
+        "createdAt": "2026-01-14T06:20:00.000Z",
+        "avatarPrompt": "Indian female farmer in a saree smiling with vegetables, portrait"
+      },
+      {
+        "id": "u-farmer-3",
+        "role": "farmer",
+        "name": "Basavaraj Patil",
+        "email": "basavaraj@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 99001 77889",
+        "language": "kn",
+        "createdAt": "2026-01-20T06:20:00.000Z",
+        "avatarPrompt": "Indian male farmer with turban in a millet field, portrait"
+      },
+      {
+        "id": "u-farmer-4",
+        "role": "farmer",
+        "name": "Savitha Reddy",
+        "email": "savitha@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 97400 33445",
+        "language": "kn",
+        "createdAt": "2026-02-02T06:20:00.000Z",
+        "avatarPrompt": "Indian female farmer holding a basket of fresh produce, portrait"
+      },
+      {
+        "id": "u-farmer-5",
+        "role": "farmer",
+        "name": "Manjunath Shetty",
+        "email": "manjunath@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 90080 66778",
+        "language": "kn",
+        "createdAt": "2026-02-10T06:20:00.000Z",
+        "avatarPrompt": "Indian male farmer standing in a coconut plantation, portrait"
+      },
+      {
+        "id": "u-farmer-6",
+        "role": "farmer",
+        "name": "Anitha Kumar",
+        "email": "anitha@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 96320 99001",
+        "language": "kn",
+        "createdAt": "2026-02-18T06:20:00.000Z",
+        "avatarPrompt": "Indian female farmer in a flower farm with marigolds, portrait"
+      },
+      {
+        "id": "u-buyer-1",
+        "role": "buyer",
+        "name": "Priya Sharma",
+        "email": "priya@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 99860 22334",
+        "language": "en",
+        "verified": true,
+        "createdAt": "2026-02-20T06:20:00.000Z",
+        "avatarPrompt": "young Indian woman with a shopping bag of vegetables, portrait"
+      },
+      {
+        "id": "u-buyer-2",
+        "role": "buyer",
+        "name": "Hotel Annapoorna",
+        "email": "annapoorna@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 98450 10101",
+        "language": "kn",
+        "verified": true,
+        "createdAt": "2026-02-22T06:20:00.000Z",
+        "avatarPrompt": "Indian restaurant kitchen receiving fresh vegetable crates, wide shot"
+      },
+      {
+        "id": "u-employee-1",
+        "role": "employee",
+        "verifierId": "v-1",
+        "name": "Manjunath R",
+        "email": "manjunath.v@farmlink.ai",
+        "password": "demo1234",
+        "phone": "+91 90080 11223",
+        "language": "en",
+        "village": "Devanahalli",
+        "district": "Bengaluru Rural",
+        "verified": true,
+        "createdAt": "2026-02-01T06:20:00.000Z",
+        "avatarPrompt": "Indian AgriTech field verification officer in a green farm field with tablet, portrait"
+      }
+    ],
+    "farmers": [
+      {
+        "id": "f-1",
+        "userId": "u-farmer-1",
+        "farmName": "Gowda Green Farms",
+        "name": "Ramesh Gowda",
+        "village": "Devanahalli",
+        "district": "Bengaluru Rural",
+        "state": "Karnataka",
+        "lat": 13.2437,
+        "lng": 77.7135,
+        "deliveryRadiusKm": 25,
+        "phone": "+91 98860 11223",
+        "soilType": "Red loam",
+        "story": "Third-generation vegetable farmer growing tomatoes, beans and greens without middlemen. We harvest to order and deliver the same morning.",
+        "verified": true,
+        "imagePrompt": "lush green vegetable farm rows in Devanahalli Karnataka, aerial"
+      },
+      {
+        "id": "f-2",
+        "userId": "u-farmer-2",
+        "farmName": "Lakshmi Organics",
+        "name": "Lakshmi Devi",
+        "village": "Hoskote",
+        "district": "Bengaluru Rural",
+        "state": "Karnataka",
+        "lat": 13.0707,
+        "lng": 77.798,
+        "deliveryRadiusKm": 30,
+        "phone": "+91 98450 44556",
+        "soilType": "Black cotton",
+        "story": "Certified organic grower. No chemical pesticides — only neem and jeevamrutha. Supplying households and hotels since 2015.",
+        "verified": true,
+        "imagePrompt": "organic vegetable farm with marigold border in Hoskote Karnataka"
+      },
+      {
+        "id": "f-3",
+        "userId": "u-farmer-3",
+        "farmName": "Patil Millet Collective",
+        "name": "Basavaraj Patil",
+        "email": "basavaraj@farmlink.ai",
+        "village": "Doddaballapur",
+        "district": "Bengaluru Rural",
+        "state": "Karnataka",
+        "lat": 13.2945,
+        "lng": 77.537,
+        "deliveryRadiusKm": 40,
+        "phone": "+91 99001 77889",
+        "soilType": "Sandy loam",
+        "story": "A collective of 12 millet farmers growing ragi, jowar and groundnut. Fair prices paid directly to each farmer.",
+        "verified": true,
+        "imagePrompt": "ragi finger millet field ready for harvest in Karnataka"
+      },
+      {
+        "id": "f-4",
+        "userId": "u-farmer-4",
+        "farmName": "Savitha Fresh Produce",
+        "name": "Savitha Reddy",
+        "village": "Anekal",
+        "district": "Bengaluru Urban",
+        "state": "Karnataka",
+        "lat": 12.71,
+        "lng": 77.696,
+        "deliveryRadiusKm": 20,
+        "phone": "+91 97400 33445",
+        "soilType": "Red sandy",
+        "story": "Fruit and vegetable grower specialising in mango, papaya and banana. Cold-chain packing available for bulk orders.",
+        "verified": false,
+        "imagePrompt": "mango orchard with fruit hanging in Anekal Karnataka"
+      },
+      {
+        "id": "f-5",
+        "userId": "u-farmer-5",
+        "farmName": "Shetty Coconut Grove",
+        "name": "Manjunath Shetty",
+        "village": "Nelamangala",
+        "district": "Bengaluru Rural",
+        "state": "Karnataka",
+        "lat": 13.0996,
+        "lng": 77.3935,
+        "deliveryRadiusKm": 35,
+        "phone": "+91 90080 66778",
+        "soilType": "Laterite",
+        "story": "Coconut, areca and spice grower. Fresh tender coconuts and dry copra supplied across Bengaluru.",
+        "verified": true,
+        "imagePrompt": "coconut grove with tall palms in Nelamangala Karnataka"
+      },
+      {
+        "id": "f-6",
+        "userId": "u-farmer-6",
+        "farmName": "Anitha Flower Garden",
+        "name": "Anitha Kumar",
+        "village": "Kanakapura",
+        "district": "Ramanagara",
+        "state": "Karnataka",
+        "lat": 12.546,
+        "lng": 77.418,
+        "deliveryRadiusKm": 45,
+        "phone": "+91 96320 99001",
+        "soilType": "Red loam",
+        "story": "Marigold, jasmine and chrysanthemum grower supplying temples and event decorators directly.",
+        "verified": false,
+        "imagePrompt": "marigold flower field in full bloom in Kanakapura Karnataka"
+      }
+    ],
+    "crops": [
+      {
+        "id": "c-1",
+        "farmerId": "f-1",
+        "cropKey": "tomato",
+        "title": "Farm Fresh Tomato",
+        "quantityKg": 420,
+        "reservedKg": 40,
+        "pricePerKg": 24,
+        "mandiPricePerKg": 32,
+        "available": true,
+        "harvestDate": "2026-12-01",
+        "description": "Hand-picked, firm red tomatoes. Ideal for households, hotels and resale.",
+        "createdAt": "2026-11-24T04:10:00.000Z"
+      },
+      {
+        "id": "c-2",
+        "farmerId": "f-1",
+        "cropKey": "beans",
+        "title": "Tender Green Beans",
+        "quantityKg": 160,
+        "reservedKg": 0,
+        "pricePerKg": 38,
+        "mandiPricePerKg": 45,
+        "available": true,
+        "harvestDate": "2026-12-02",
+        "description": "Crisp tender beans, harvested this morning. Sold by weight.",
+        "createdAt": "2026-11-25T04:10:00.000Z"
+      },
+      {
+        "id": "c-3",
+        "farmerId": "f-1",
+        "cropKey": "coriander",
+        "title": "Fresh Coriander Bunch",
+        "quantityKg": 60,
+        "reservedKg": 10,
+        "pricePerKg": 40,
+        "mandiPricePerKg": 48,
+        "available": true,
+        "harvestDate": "2026-12-02",
+        "description": "Aromatic coriander with roots intact for longer shelf life.",
+        "createdAt": "2026-11-28T04:10:00.000Z"
+      },
+      {
+        "id": "c-4",
+        "farmerId": "f-2",
+        "cropKey": "carrot",
+        "title": "Organic Carrot",
+        "quantityKg": 240,
+        "reservedKg": 0,
+        "pricePerKg": 30,
+        "mandiPricePerKg": 35,
+        "available": true,
+        "harvestDate": "2026-12-01",
+        "description": "Sweet organic carrots grown with jeevamrutha. Certified organic.",
+        "createdAt": "2026-11-23T04:10:00.000Z"
+      },
+      {
+        "id": "c-5",
+        "farmerId": "f-2",
+        "cropKey": "chilli",
+        "title": "Green Chilli (Organic)",
+        "quantityKg": 130,
+        "reservedKg": 20,
+        "pricePerKg": 36,
+        "mandiPricePerKg": 42,
+        "available": true,
+        "harvestDate": "2026-12-02",
+        "description": "Medium-hot organic green chillies, no pesticide residue.",
+        "createdAt": "2026-11-27T04:10:00.000Z"
+      },
+      {
+        "id": "c-6",
+        "farmerId": "f-2",
+        "cropKey": "brinjal",
+        "title": "Purple Brinjal",
+        "quantityKg": 90,
+        "reservedKg": 0,
+        "pricePerKg": 20,
+        "mandiPricePerKg": 24,
+        "available": false,
+        "harvestDate": "2026-12-05",
+        "description": "Glossy purple brinjals, next harvest on 5 Dec. Pre-book now.",
+        "createdAt": "2026-11-26T04:10:00.000Z"
+      },
+      {
+        "id": "c-7",
+        "farmerId": "f-3",
+        "cropKey": "ragi",
+        "title": "Ragi (Finger Millet)",
+        "quantityKg": 800,
+        "reservedKg": 100,
+        "pricePerKg": 33,
+        "mandiPricePerKg": 38,
+        "available": true,
+        "harvestDate": "2026-11-20",
+        "description": "Sun-dried, cleaned ragi. High calcium variety. Bulk rates available.",
+        "createdAt": "2026-11-21T04:10:00.000Z"
+      },
+      {
+        "id": "c-8",
+        "farmerId": "f-3",
+        "cropKey": "groundnut",
+        "title": "Groundnut (with shell)",
+        "quantityKg": 500,
+        "reservedKg": 0,
+        "pricePerKg": 55,
+        "mandiPricePerKg": 62,
+        "available": true,
+        "harvestDate": "2026-11-18",
+        "description": "Well-filled groundnut pods, 68% shelling out-turn.",
+        "createdAt": "2026-11-19T04:10:00.000Z"
+      },
+      {
+        "id": "c-9",
+        "farmerId": "f-3",
+        "cropKey": "maize",
+        "title": "Sweet Corn",
+        "quantityKg": 300,
+        "reservedKg": 0,
+        "pricePerKg": 16,
+        "mandiPricePerKg": 20,
+        "available": true,
+        "harvestDate": "2026-12-01",
+        "description": "Sweet corn cobs with husk, ideal for street vendors and hotels.",
+        "createdAt": "2026-11-29T04:10:00.000Z"
+      },
+      {
+        "id": "c-10",
+        "farmerId": "f-4",
+        "cropKey": "mango",
+        "title": "Alphonso Mango",
+        "quantityKg": 350,
+        "reservedKg": 50,
+        "pricePerKg": 78,
+        "mandiPricePerKg": 90,
+        "available": true,
+        "harvestDate": "2026-12-01",
+        "description": "Naturally ripened Alphonso mangoes, grade A. Box packing available.",
+        "createdAt": "2026-11-25T04:10:00.000Z"
+      },
+      {
+        "id": "c-11",
+        "farmerId": "f-4",
+        "cropKey": "banana",
+        "title": "Yelakki Banana",
+        "quantityKg": 200,
+        "reservedKg": 0,
+        "pricePerKg": 46,
+        "mandiPricePerKg": 55,
+        "available": true,
+        "harvestDate": "2026-12-02",
+        "description": "Sweet Yelakki (Elaichi) bananas, priced per dozen.",
+        "createdAt": "2026-11-28T04:10:00.000Z"
+      },
+      {
+        "id": "c-12",
+        "farmerId": "f-4",
+        "cropKey": "papaya",
+        "title": "Ripe Papaya",
+        "quantityKg": 150,
+        "reservedKg": 0,
+        "pricePerKg": 24,
+        "mandiPricePerKg": 30,
+        "available": false,
+        "harvestDate": "2026-12-07",
+        "description": "Sweet red-flesh papaya, harvest from 7 Dec.",
+        "createdAt": "2026-11-27T04:10:00.000Z"
+      },
+      {
+        "id": "c-13",
+        "farmerId": "f-5",
+        "cropKey": "coconut",
+        "title": "Tender Coconut",
+        "quantityKg": 600,
+        "reservedKg": 60,
+        "pricePerKg": 26,
+        "mandiPricePerKg": 32,
+        "available": true,
+        "harvestDate": "2026-11-30",
+        "description": "Fresh tender coconuts with sweet water. Priced per piece.",
+        "createdAt": "2026-11-24T04:10:00.000Z"
+      },
+      {
+        "id": "c-14",
+        "farmerId": "f-5",
+        "cropKey": "ginger",
+        "title": "Fresh Ginger",
+        "quantityKg": 120,
+        "reservedKg": 0,
+        "pricePerKg": 58,
+        "mandiPricePerKg": 70,
+        "available": true,
+        "harvestDate": "2026-11-26",
+        "description": "Aromatic fresh ginger with high oil content.",
+        "createdAt": "2026-11-26T04:10:00.000Z"
+      },
+      {
+        "id": "c-15",
+        "farmerId": "f-5",
+        "cropKey": "turmeric",
+        "title": "Turmeric Fingers",
+        "quantityKg": 180,
+        "reservedKg": 0,
+        "pricePerKg": 102,
+        "mandiPricePerKg": 120,
+        "available": true,
+        "harvestDate": "2026-11-15",
+        "description": "High-curcumin turmeric fingers, polished and sun-dried.",
+        "createdAt": "2026-11-16T04:10:00.000Z"
+      },
+      {
+        "id": "c-16",
+        "farmerId": "f-6",
+        "cropKey": "marigold",
+        "title": "Marigold Flowers",
+        "quantityKg": 70,
+        "reservedKg": 15,
+        "pricePerKg": 48,
+        "mandiPricePerKg": 60,
+        "available": true,
+        "harvestDate": "2026-12-03",
+        "description": "Bright orange marigold, fresh cut for garlands and decor.",
+        "createdAt": "2026-12-01T04:10:00.000Z"
+      },
+      {
+        "id": "c-17",
+        "farmerId": "f-6",
+        "cropKey": "tomato",
+        "title": "Country Tomato",
+        "quantityKg": 140,
+        "reservedKg": 0,
+        "pricePerKg": 22,
+        "mandiPricePerKg": 32,
+        "available": true,
+        "harvestDate": "2026-12-02",
+        "description": "Nati (country) tomatoes with a tangy taste, good for chutney.",
+        "createdAt": "2026-11-30T04:10:00.000Z"
+      },
+      {
+        "id": "c-18",
+        "farmerId": "f-1",
+        "cropKey": "onion",
+        "title": "Bangalore Rose Onion",
+        "quantityKg": 260,
+        "reservedKg": 0,
+        "pricePerKg": 22,
+        "mandiPricePerKg": 28,
+        "available": true,
+        "harvestDate": "2026-11-22",
+        "description": "Small Bangalore Rose onions, excellent shelf life.",
+        "createdAt": "2026-11-22T04:10:00.000Z"
+      },
+      {
+        "id": "c-19",
+        "farmerId": "f-2",
+        "cropKey": "grapes",
+        "title": "Seedless Grapes",
+        "quantityKg": 110,
+        "reservedKg": 0,
+        "pricePerKg": 62,
+        "mandiPricePerKg": 75,
+        "available": true,
+        "harvestDate": "2026-12-01",
+        "description": "Crisp seedless green grapes, export grade.",
+        "createdAt": "2026-11-29T04:10:00.000Z"
+      },
+      {
+        "id": "c-20",
+        "farmerId": "f-3",
+        "cropKey": "paddy",
+        "title": "Paddy (Sona Masuri)",
+        "quantityKg": 1200,
+        "reservedKg": 0,
+        "pricePerKg": 19,
+        "mandiPricePerKg": 23,
+        "available": true,
+        "harvestDate": "2026-11-12",
+        "description": "Sona Masuri paddy, moisture tested. Tonne rates negotiable.",
+        "createdAt": "2026-11-13T04:10:00.000Z"
+      }
+    ],
+    "orders": [
+      {
+        "id": "o-1",
+        "orderNo": "FL-1001",
+        "txnId": "FLX-2026-10001",
+        "buyerId": "u-buyer-1",
+        "farmerId": "f-1",
+        "cropId": "c-1",
+        "quantityKg": 10,
+        "pricePerKg": 24,
+        "totalAmount": 240,
+        "status": "delivered",
+        "deliveryAddress": "Flat 302, Green Meadows, Whitefield, Bengaluru",
+        "note": "Please deliver before 9 AM.",
+        "createdAt": "2026-11-26T03:30:00.000Z",
+        "timeline": [
+          {
+            "status": "requested",
+            "at": "2026-11-26T03:30:00.000Z",
+            "by": "u-buyer-1"
+          },
+          {
+            "status": "accepted",
+            "at": "2026-11-26T05:10:00.000Z",
+            "by": "u-farmer-1"
+          },
+          {
+            "status": "delivered",
+            "at": "2026-11-27T03:45:00.000Z",
+            "by": "u-farmer-1"
+          }
+        ]
+      },
+      {
+        "id": "o-2",
+        "orderNo": "FL-1002",
+        "txnId": "FLX-2026-10002",
+        "buyerId": "u-buyer-2",
+        "farmerId": "f-2",
+        "cropId": "c-4",
+        "quantityKg": 40,
+        "pricePerKg": 30,
+        "totalAmount": 1200,
+        "status": "delivered",
+        "deliveryAddress": "Hotel Annapoorna, Hosur Road, Bengaluru",
+        "note": "Weekly recurring order for the kitchen.",
+        "createdAt": "2026-11-27T02:15:00.000Z",
+        "timeline": [
+          {
+            "status": "requested",
+            "at": "2026-11-27T02:15:00.000Z",
+            "by": "u-buyer-2"
+          },
+          {
+            "status": "accepted",
+            "at": "2026-11-27T03:00:00.000Z",
+            "by": "u-farmer-2"
+          },
+          {
+            "status": "delivered",
+            "at": "2026-11-28T02:30:00.000Z",
+            "by": "u-farmer-2"
+          }
+        ]
+      },
+      {
+        "id": "o-3",
+        "orderNo": "FL-1003",
+        "txnId": "FLX-2026-10003",
+        "buyerId": "u-buyer-1",
+        "farmerId": "f-3",
+        "cropId": "c-7",
+        "quantityKg": 25,
+        "pricePerKg": 33,
+        "totalAmount": 825,
+        "status": "sealed",
+        "deliveryAddress": "Flat 302, Green Meadows, Whitefield, Bengaluru",
+        "note": "",
+        "createdAt": "2026-12-01T04:00:00.000Z",
+        "timeline": [
+          {
+            "status": "requested",
+            "at": "2026-12-01T04:00:00.000Z",
+            "by": "u-buyer-1"
+          },
+          {
+            "status": "accepted",
+            "at": "2026-12-01T05:20:00.000Z",
+            "by": "u-farmer-3"
+          },
+          {
+            "status": "sealed",
+            "at": "2026-12-03T14:40:04.543Z",
+            "by": "v-1"
+          }
+        ],
+        "verification": {
+          "verifierId": "v-1",
+          "name": "Manjunath R",
+          "town": "Devanahalli",
+          "distanceKm": 19.9,
+          "status": "in_progress",
+          "at": "2026-12-01T05:21:00.000Z",
+          "rating": 4.8,
+          "acceptedAt": "2026-12-03T14:52:04.256Z",
+          "visitedAt": "2026-12-03T14:52:04.256Z",
+          "checklist": {
+            "physicalOk": true,
+            "weightKg": 25,
+            "ripeness": "Grade A",
+            "defectNote": "",
+            "updatedAt": "2026-12-03T14:39:51.058Z"
+          },
+          "completedAt": "2026-12-03T14:40:04.543Z",
+          "handoverComplete": true
+        },
+        "proof": {
+          "method": "live",
+          "image": "/images/agritech-hero-cinematic.jpg",
+          "netWeightKg": 25,
+          "grade": "A",
+          "defects": "",
+          "gps": {
+            "lat": 13.13682,
+            "lng": 78.1294
+          },
+          "capturedAt": "2026-12-03T14:39:52.829Z",
+          "ai": {
+            "status": "passed",
+            "confidence": 99.2,
+            "clarity": "Optimal",
+            "validatedAt": "2026-12-03T14:39:52.829Z"
+          }
+        },
+        "sealId": "#SEAL-8891-A",
+        "handoverOtp": "7304",
+        "sealedAt": "2026-12-03T14:40:04.543Z",
+        "logistics": {
+          "driverName": "Suresh Kumar",
+          "vehicleNo": "KA-01-AG-4821",
+          "handedOverAt": "2026-12-03T14:40:04.543Z",
+          "verifiedBy": "v-1"
+        },
+        "escrow": {
+          "status": "held",
+          "amount": 825,
+          "heldAt": "2026-12-03T14:40:04.543Z"
+        },
+        "deliveryVerification": {
+          "verifierId": "v-1",
+          "name": "Manjunath R",
+          "status": "accepted",
+          "acceptedAt": "2026-12-03T14:40:22.101Z",
+          "payout": 350
+        }
+      },
+      {
+        "id": "o-4",
+        "orderNo": "FL-1004",
+        "txnId": "FLX-2026-10004",
+        "buyerId": "u-buyer-2",
+        "farmerId": "f-5",
+        "cropId": "c-13",
+        "quantityKg": 100,
+        "pricePerKg": 26,
+        "totalAmount": 2600,
+        "status": "requested",
+        "deliveryAddress": "Hotel Annapoorna, Hosur Road, Bengaluru",
+        "note": "Need 100 tender coconuts for the weekend.",
+        "createdAt": "2026-12-02T03:10:00.000Z",
+        "timeline": [
+          {
+            "status": "requested",
+            "at": "2026-12-02T03:10:00.000Z",
+            "by": "u-buyer-2"
+          }
+        ]
+      },
+      {
+        "id": "o-5",
+        "orderNo": "FL-1005",
+        "txnId": "FLX-2026-10005",
+        "buyerId": "u-buyer-1",
+        "farmerId": "f-6",
+        "cropId": "c-16",
+        "quantityKg": 5,
+        "pricePerKg": 48,
+        "totalAmount": 240,
+        "status": "requested",
+        "deliveryAddress": "Flat 302, Green Meadows, Whitefield, Bengaluru",
+        "note": "For a small house function.",
+        "createdAt": "2026-12-02T06:40:00.000Z",
+        "timeline": [
+          {
+            "status": "requested",
+            "at": "2026-12-02T06:40:00.000Z",
+            "by": "u-buyer-1"
+          }
+        ]
+      },
+      {
+        "id": "o-6",
+        "orderNo": "FL-1006",
+        "txnId": "FLX-2026-10006",
+        "buyerId": "u-buyer-1",
+        "farmerId": "f-4",
+        "cropId": "c-12",
+        "quantityKg": 15,
+        "pricePerKg": 24,
+        "totalAmount": 360,
+        "status": "declined",
+        "deliveryAddress": "Flat 302, Green Meadows, Whitefield, Bengaluru",
+        "note": "",
+        "createdAt": "2026-11-30T05:00:00.000Z",
+        "timeline": [
+          {
+            "status": "requested",
+            "at": "2026-11-30T05:00:00.000Z",
+            "by": "u-buyer-1"
+          },
+          {
+            "status": "declined",
+            "at": "2026-11-30T06:30:00.000Z",
+            "by": "u-farmer-4",
+            "reason": "Current harvest already reserved."
+          }
+        ]
+      },
+      {
+        "id": "o-7",
+        "orderNo": "FL-1007",
+        "txnId": "FLX-2026-10007",
+        "buyerId": "u-buyer-1",
+        "farmerId": "f-1",
+        "cropId": "c-1",
+        "quantityKg": 40,
+        "pricePerKg": 24,
+        "mandiPricePerKg": 32,
+        "totalAmount": 960,
+        "status": "sealed",
+        "sealId": "#SEAL-4412-K",
+        "handoverOtp": "6194",
+        "deliveryAddress": "Flat 302, Green Meadows, Whitefield, Bengaluru",
+        "buyerCoords": {
+          "lat": 12.9698,
+          "lng": 77.75
+        },
+        "note": "Morning dispatch — sealed at farm gate.",
+        "createdAt": "2026-12-03T05:10:00.000Z",
+        "sealedAt": "2026-12-03T06:45:00.000Z",
+        "escrow": {
+          "status": "held",
+          "amount": 960,
+          "heldAt": "2026-12-03T06:45:00.000Z"
+        },
+        "proof": {
+          "method": "live",
+          "image": "/images/agritech-hero-cinematic.jpg",
+          "netWeightKg": 40,
+          "grade": "A",
+          "defects": "Firm red tomatoes, zero bruising.",
+          "gps": {
+            "lat": 13.2437,
+            "lng": 77.7135
+          },
+          "capturedAt": "2026-12-03T06:40:00.000Z",
+          "ai": {
+            "status": "passed",
+            "confidence": 99.4,
+            "clarity": "Optimal",
+            "validatedAt": "2026-12-03T06:41:00.000Z"
+          }
+        },
+        "verification": {
+          "verifierId": "v-1",
+          "name": "Manjunath R",
+          "town": "Devanahalli",
+          "distanceKm": 2.1,
+          "status": "verified",
+          "at": "2026-12-03T06:15:00.000Z",
+          "completedAt": "2026-12-03T06:41:00.000Z",
+          "rating": 4.8
+        },
+        "timeline": [
+          {
+            "status": "requested",
+            "at": "2026-12-03T05:10:00.000Z",
+            "by": "u-buyer-1"
+          },
+          {
+            "status": "accepted",
+            "at": "2026-12-03T05:45:00.000Z",
+            "by": "u-farmer-1"
+          },
+          {
+            "status": "sealed",
+            "at": "2026-12-03T06:45:00.000Z",
+            "by": "u-farmer-1"
+          }
+        ],
+        "deliveryVerification": {
+          "receiptStatus": "received",
+          "damageStatus": "none",
+          "shortfallKg": 0,
+          "damageNote": "",
+          "inspectedAt": "2026-12-03T14:38:00.174Z",
+          "status": "matched",
+          "finalProof": {
+            "image": "/images/agritech-hero-cinematic.jpg",
+            "deliveredWeightKg": 40,
+            "gps": {
+              "lat": 13.13682,
+              "lng": 78.1294
+            },
+            "capturedAt": "2026-12-03T14:38:17.552Z"
+          },
+          "aiComparison": {
+            "result": "match_confirmed",
+            "preShipmentWeightKg": 40,
+            "finalDeliveredWeightKg": 40,
+            "sealIntact": true,
+            "confidence": 98.7,
+            "comparedAt": "2026-12-03T14:38:17.552Z",
+            "summary": "Match confirmed: final delivery proof matches pre-shipment farm video & weight."
+          }
+        },
+        "finalProof": {
+          "image": "/images/agritech-hero-cinematic.jpg",
+          "deliveredWeightKg": 40,
+          "gps": {
+            "lat": 13.13682,
+            "lng": 78.1294
+          },
+          "capturedAt": "2026-12-03T14:38:17.552Z"
+        },
+        "evidenceArchive": {
+          "preShipmentProof": {
+            "method": "live",
+            "image": "/images/agritech-hero-cinematic.jpg",
+            "netWeightKg": 40,
+            "grade": "A",
+            "defects": "Firm red tomatoes, zero bruising.",
+            "gps": {
+              "lat": 13.2437,
+              "lng": 77.7135
+            },
+            "capturedAt": "2026-12-03T06:40:00.000Z",
+            "ai": {
+              "status": "passed",
+              "confidence": 99.4,
+              "clarity": "Optimal",
+              "validatedAt": "2026-12-03T06:41:00.000Z"
+            }
+          },
+          "finalDeliveryProof": {
+            "image": "/images/agritech-hero-cinematic.jpg",
+            "deliveredWeightKg": 40,
+            "gps": {
+              "lat": 13.13682,
+              "lng": 78.1294
+            },
+            "capturedAt": "2026-12-03T14:38:17.552Z"
+          },
+          "retainedAt": "2026-12-03T14:38:17.552Z"
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r-1",
+        "orderId": "o-1",
+        "farmerId": "f-1",
+        "buyerId": "u-buyer-1",
+        "rating": 5,
+        "comment": "Tomatoes were very fresh and the price was better than my local market. Will order again.",
+        "createdAt": "2026-11-27T06:00:00.000Z"
+      },
+      {
+        "id": "r-2",
+        "orderId": "o-2",
+        "farmerId": "f-2",
+        "buyerId": "u-buyer-2",
+        "rating": 5,
+        "comment": "Genuinely organic carrots, consistent quality for our restaurant kitchen.",
+        "createdAt": "2026-11-28T07:30:00.000Z"
+      },
+      {
+        "id": "r-3",
+        "farmerId": "f-1",
+        "buyerId": "u-buyer-2",
+        "rating": 4,
+        "comment": "Good beans, delivery was slightly late but the farmer informed us in advance.",
+        "createdAt": "2026-11-20T07:30:00.000Z"
+      },
+      {
+        "id": "r-4",
+        "farmerId": "f-3",
+        "buyerId": "u-buyer-1",
+        "rating": 5,
+        "comment": "Ragi quality is excellent and the collective gives a fair rate to farmers.",
+        "createdAt": "2026-11-22T07:30:00.000Z"
+      },
+      {
+        "id": "r-5",
+        "farmerId": "f-5",
+        "buyerId": "u-buyer-2",
+        "rating": 4,
+        "comment": "Tender coconuts were sweet. Bulk pricing worked well for us.",
+        "createdAt": "2026-11-18T07:30:00.000Z"
+      }
+    ],
+    "verifiers": [
+      {
+        "id": "v-1",
+        "userId": "u-employee-1",
+        "name": "Manjunath R",
+        "phone": "+91 90080 11223",
+        "town": "Devanahalli",
+        "district": "Bengaluru Rural",
+        "lat": 13.2437,
+        "lng": 77.7135,
+        "rating": 4.8,
+        "checks": 129,
+        "active": true,
+        "upi": "verifier@okaxis",
+        "walletBalance": 3900,
+        "tasksThisWeek": 9,
+        "faceVerified": true,
+        "bgChecked": true,
+        "certifiedCategories": [
+          "grains"
+        ],
+        "payoutPerLead": 450,
+        "urgentBonus": 120
+      },
+      {
+        "id": "v-2",
+        "name": "Shobha N",
+        "phone": "+91 90080 22334",
+        "town": "Hoskote",
+        "district": "Bengaluru Rural",
+        "lat": 13.0707,
+        "lng": 77.798,
+        "rating": 4.6,
+        "checks": 96,
+        "active": true,
+        "walletBalance": 2250,
+        "tasksThisWeek": 5,
+        "faceVerified": true,
+        "bgChecked": true,
+        "certifiedCategories": [
+          "vegetables",
+          "fruits"
+        ]
+      },
+      {
+        "id": "v-3",
+        "name": "Imran Pasha",
+        "phone": "+91 90080 33445",
+        "town": "Doddaballapur",
+        "district": "Bengaluru Rural",
+        "lat": 13.2945,
+        "lng": 77.537,
+        "rating": 4.7,
+        "checks": 112,
+        "active": true,
+        "walletBalance": 2700,
+        "tasksThisWeek": 6,
+        "faceVerified": true,
+        "bgChecked": true,
+        "certifiedCategories": [
+          "grains",
+          "vegetables"
+        ]
+      },
+      {
+        "id": "v-4",
+        "name": "Girija S",
+        "phone": "+91 90080 44556",
+        "town": "Anekal",
+        "district": "Bengaluru Urban",
+        "lat": 12.71,
+        "lng": 77.696,
+        "rating": 4.5,
+        "checks": 74,
+        "active": true,
+        "walletBalance": 1800,
+        "tasksThisWeek": 4,
+        "faceVerified": true,
+        "bgChecked": true,
+        "certifiedCategories": [
+          "fruits"
+        ]
+      },
+      {
+        "id": "v-5",
+        "name": "Yellappa M",
+        "phone": "+91 90080 55667",
+        "town": "Nelamangala",
+        "district": "Bengaluru Rural",
+        "lat": 13.0996,
+        "lng": 77.3937,
+        "rating": 4.9,
+        "checks": 141,
+        "active": true,
+        "walletBalance": 4050,
+        "tasksThisWeek": 9,
+        "faceVerified": true,
+        "bgChecked": true,
+        "certifiedCategories": [
+          "spices",
+          "fruits"
+        ]
+      }
+    ],
+    "standingCrops": [
+      {
+        "id": "sc-1",
+        "farmerId": "f-1",
+        "farmerUserId": "u-farmer-1",
+        "farmName": "Gowda Green Farms",
+        "cropKey": "tomato",
+        "title": "Heirloom Farm Tomatoes (Standing Lot)",
+        "category": "vegetables",
+        "estimatedYieldKg": 600,
+        "reservedKg": 120,
+        "pricePerKg": 24,
+        "mandiPricePerKg": 32,
+        "expectedHarvestDate": "2026-12-08",
+        "plantingDate": "2026-10-09",
+        "village": "Devanahalli",
+        "district": "Bengaluru Rural",
+        "status": "ready_for_harvest"
+      },
+      {
+        "id": "sc-2",
+        "farmerId": "f-1",
+        "farmerUserId": "u-farmer-1",
+        "farmName": "Gowda Green Farms",
+        "cropKey": "beans",
+        "title": "Tender Green Beans (Week 1 Harvest)",
+        "category": "vegetables",
+        "estimatedYieldKg": 320,
+        "reservedKg": 0,
+        "pricePerKg": 37,
+        "mandiPricePerKg": 45,
+        "expectedHarvestDate": "2026-12-09",
+        "plantingDate": "2026-10-19",
+        "village": "Devanahalli",
+        "district": "Bengaluru Rural",
+        "status": "ready_for_harvest"
+      },
+      {
+        "id": "sc-3",
+        "farmerId": "f-2",
+        "farmerUserId": "u-farmer-2",
+        "farmName": "Lakshmi Organics",
+        "cropKey": "carrot",
+        "title": "Organic Sweet Carrots (Week 2 Lot)",
+        "category": "vegetables",
+        "estimatedYieldKg": 450,
+        "reservedKg": 80,
+        "pricePerKg": 29,
+        "mandiPricePerKg": 35,
+        "expectedHarvestDate": "2026-12-14",
+        "plantingDate": "2026-10-02",
+        "village": "Hoskote",
+        "district": "Bengaluru Rural",
+        "status": "growing"
+      },
+      {
+        "id": "sc-4",
+        "farmerId": "f-5",
+        "farmerUserId": "u-farmer-5",
+        "farmName": "Shetty Coconut Grove",
+        "cropKey": "coconut",
+        "title": "Tender Coconuts (Week 2 Batch)",
+        "category": "fruits",
+        "estimatedYieldKg": 700,
+        "reservedKg": 0,
+        "pricePerKg": 25,
+        "mandiPricePerKg": 32,
+        "expectedHarvestDate": "2026-12-16",
+        "plantingDate": "2026-09-04",
+        "village": "Nelamangala",
+        "district": "Bengaluru Rural",
+        "status": "growing"
+      },
+      {
+        "id": "sc-5",
+        "farmerId": "f-3",
+        "farmerUserId": "u-farmer-3",
+        "farmName": "Patil Millet Collective",
+        "cropKey": "ragi",
+        "title": "Finger Millet / Ragi (Week 3 Lot)",
+        "category": "grains",
+        "estimatedYieldKg": 1200,
+        "reservedKg": 0,
+        "pricePerKg": 32,
+        "mandiPricePerKg": 38,
+        "expectedHarvestDate": "2026-12-21",
+        "plantingDate": "2026-09-14",
+        "village": "Doddaballapur",
+        "district": "Bengaluru Rural",
+        "status": "growing"
+      },
+      {
+        "id": "sc-6",
+        "farmerId": "f-4",
+        "farmerUserId": "u-farmer-4",
+        "farmName": "Savitha Fresh Produce",
+        "cropKey": "mango",
+        "title": "Alphonso Orchard Harvest (Week 4 Lot)",
+        "category": "fruits",
+        "estimatedYieldKg": 800,
+        "reservedKg": 0,
+        "pricePerKg": 76,
+        "mandiPricePerKg": 90,
+        "expectedHarvestDate": "2026-12-28",
+        "plantingDate": "2026-08-15",
+        "village": "Anekal",
+        "district": "Bengaluru Urban",
+        "status": "growing"
+      }
+    ],
+    "preBookings": [
+      {
+        "id": "pb-1",
+        "bookingNo": "PB-2001",
+        "standingCropId": "sc-1",
+        "farmerId": "f-1",
+        "farmerUserId": "u-farmer-1",
+        "buyerId": "u-buyer-1",
+        "quantityKg": 120,
+        "pricePerKg": 24,
+        "mandiPricePerKg": 32,
+        "grossAmount": 2880,
+        "platformFeePct": 2.5,
+        "platformFeeAmount": 72,
+        "farmerNetPayout": 2808,
+        "escrowState": "advance_held",
+        "farmGateOtp": "4821",
+        "expectedHarvestAt": "2026-12-08",
+        "releasedAt": null,
+        "createdAt": "2026-12-03T12:25:56.135Z"
+      },
+      {
+        "id": "pb-2",
+        "bookingNo": "PB-2002",
+        "standingCropId": "sc-3",
+        "farmerId": "f-2",
+        "farmerUserId": "u-farmer-2",
+        "buyerId": "u-buyer-1",
+        "quantityKg": 80,
+        "pricePerKg": 29,
+        "mandiPricePerKg": 35,
+        "grossAmount": 2320,
+        "platformFeePct": 2.5,
+        "platformFeeAmount": 58,
+        "farmerNetPayout": 2262,
+        "escrowState": "final_funded",
+        "farmGateOtp": "7392",
+        "expectedHarvestAt": "2026-12-14",
+        "releasedAt": null,
+        "createdAt": "2026-12-03T12:25:56.135Z"
+      }
+    ],
+    "escrowMilestones": [
+      {
+        "id": "pb-1-m20",
+        "preBookingId": "pb-1",
+        "milestoneType": "advance_20",
+        "percentage": 20,
+        "amount": 576,
+        "status": "held",
+        "fundedAt": "2026-12-03T12:25:56.135Z",
+        "releasedAt": null,
+        "feeDeducted": 0,
+        "netToFarmer": 0
+      },
+      {
+        "id": "pb-1-m80",
+        "preBookingId": "pb-1",
+        "milestoneType": "final_80",
+        "percentage": 80,
+        "amount": 2304,
+        "status": "pending",
+        "fundedAt": null,
+        "releasedAt": null,
+        "feeDeducted": 0,
+        "netToFarmer": 0
+      },
+      {
+        "id": "pb-2-m20",
+        "preBookingId": "pb-2",
+        "milestoneType": "advance_20",
+        "percentage": 20,
+        "amount": 464,
+        "status": "held",
+        "fundedAt": "2026-12-03T12:25:56.135Z",
+        "releasedAt": null,
+        "feeDeducted": 0,
+        "netToFarmer": 0
+      },
+      {
+        "id": "pb-2-m80",
+        "preBookingId": "pb-2",
+        "milestoneType": "final_80",
+        "percentage": 80,
+        "amount": 1856,
+        "status": "held",
+        "fundedAt": "2026-12-03T12:25:56.135Z",
+        "releasedAt": null,
+        "feeDeducted": 0,
+        "netToFarmer": 0
+      }
+    ],
+    "growthUpdates": [
+      {
+        "id": "gu-1",
+        "standingCropId": "sc-3",
+        "farmerId": "f-2",
+        "photoUrl": "/images/agritech-hero-cinematic.jpg",
+        "ripenessPct": 82,
+        "healthStatus": "healthy",
+        "note": "Uniform carrot foliage and deep orange root growth confirmed ahead of harvest.",
+        "daysToHarvest": 11,
+        "isSevenDayCheck": false,
+        "createdAt": "2026-12-03T12:25:56.135Z"
+      }
+    ],
+    "feedbacks": [
+      {
+        "id": "fb-1",
+        "role": "customer",
+        "userName": "Priya Sharma",
+        "topic": "Field Verification",
+        "rating": 5,
+        "comment": "Side-by-side farm proof and doorstep photo gave full confidence in tomato freshness.",
+        "createdAt": "2026-12-01T08:15:00.000Z"
+      },
+      {
+        "id": "fb-2",
+        "role": "farmer",
+        "userName": "Ramesh Gowda",
+        "topic": "20/80 Escrow & Payout",
+        "rating": 5,
+        "comment": "20% advance locked early and 80% released right at farm-gate OTP handover.",
+        "createdAt": "2026-12-02T09:30:00.000Z"
+      },
+      {
+        "id": "fb-3",
+        "role": "employee",
+        "userName": "Manjunath R",
+        "topic": "App Experience",
+        "rating": 5,
+        "comment": "GPS check-in and instant UPI payout after verified delivery work smoothly in Devanahalli.",
+        "createdAt": "2026-12-02T11:45:00.000Z"
+      }
+    ],
+    "conversations": [
+      {
+        "id": "co-mx7o0uwe-x1s1k",
+        "userId": "u-farmer-1",
+        "messages": [
+          {
+            "id": "u-1796309072985",
+            "at": "2026-12-03T14:44:32.985Z",
+            "role": "user",
+            "text": "ಬಲೆ ಎಷ್ಟು?"
+          },
+          {
+            "id": "a-1796309073086",
+            "at": "2026-12-03T14:44:33.086Z",
+            "role": "assistant",
+            "text": "ನನ್ನ ಕೃಷಿ ಮಾಹಿತಿ ಮೂಲಗಳಲ್ಲಿ ಇದಕ್ಕೆ ನಂಬಿಕಾರ್ಹ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಇದು ನನ್ನ ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ, ಅಥವಾ ಹವಾಮಾನ, ಯೋಜನೆ, ಮಂಡಿ ಬೆಲೆ ಅಥವಾ ಬೆಳೆ ಆರೈಕೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+            "meta": {
+              "intent": "fallback",
+              "inScope": false,
+              "sources": [],
+              "live": false,
+              "provider": "rules"
+            }
+          },
+          {
+            "id": "u-1796309090127",
+            "at": "2026-12-03T14:44:50.127Z",
+            "role": "user",
+            "text": "ರೇಟಿಂಗ್ಸ್ ಖಂಡಿತ."
+          },
+          {
+            "id": "a-1796309090168",
+            "at": "2026-12-03T14:44:50.168Z",
+            "role": "assistant",
+            "text": "ನನ್ನ ಕೃಷಿ ಮಾಹಿತಿ ಮೂಲಗಳಲ್ಲಿ ಇದಕ್ಕೆ ನಂಬಿಕಾರ್ಹ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಇದು ನನ್ನ ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ, ಅಥವಾ ಹವಾಮಾನ, ಯೋಜನೆ, ಮಂಡಿ ಬೆಲೆ ಅಥವಾ ಬೆಳೆ ಆರೈಕೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+            "meta": {
+              "intent": "fallback",
+              "inScope": false,
+              "sources": [],
+              "live": false,
+              "provider": "rules"
+            }
+          },
+          {
+            "id": "u-1796309104704",
+            "at": "2026-12-03T14:45:04.704Z",
+            "role": "user",
+            "text": "ರೇಟು ಎಷ್ಟು?"
+          },
+          {
+            "id": "a-1796309104746",
+            "at": "2026-12-03T14:45:04.746Z",
+            "role": "assistant",
+            "text": "ನನ್ನ ಕೃಷಿ ಮಾಹಿತಿ ಮೂಲಗಳಲ್ಲಿ ಇದಕ್ಕೆ ನಂಬಿಕಾರ್ಹ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಇದು ನನ್ನ ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ, ಅಥವಾ ಹವಾಮಾನ, ಯೋಜನೆ, ಮಂಡಿ ಬೆಲೆ ಅಥವಾ ಬೆಳೆ ಆರೈಕೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+            "meta": {
+              "intent": "fallback",
+              "inScope": false,
+              "sources": [],
+              "live": false,
+              "provider": "rules"
+            }
+          },
+          {
+            "id": "u-1796309114980",
+            "at": "2026-12-03T14:45:14.980Z",
+            "role": "user",
+            "text": "ಮೆಚ್ಚುಗೆ ದ ರೇಟು ಎಷ್ಟು ಟೊಮೆಟೊ."
+          },
+          {
+            "id": "a-1796309115031",
+            "at": "2026-12-03T14:45:15.031Z",
+            "role": "assistant",
+            "text": "ನನ್ನ ಕೃಷಿ ಮಾಹಿತಿ ಮೂಲಗಳಲ್ಲಿ ಇದಕ್ಕೆ ನಂಬಿಕಾರ್ಹ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಇದು ನನ್ನ ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ, ಅಥವಾ ಹವಾಮಾನ, ಯೋಜನೆ, ಮಂಡಿ ಬೆಲೆ ಅಥವಾ ಬೆಳೆ ಆರೈಕೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+            "meta": {
+              "intent": "fallback",
+              "inScope": false,
+              "sources": [],
+              "live": false,
+              "provider": "rules"
+            }
+          },
+          {
+            "id": "u-1796309126618",
+            "at": "2026-12-03T14:45:26.618Z",
+            "role": "user",
+            "text": "ರೇಟು ಎಷ್ಟು?"
+          },
+          {
+            "id": "a-1796309126675",
+            "at": "2026-12-03T14:45:26.675Z",
+            "role": "assistant",
+            "text": "ನನ್ನ ಕೃಷಿ ಮಾಹಿತಿ ಮೂಲಗಳಲ್ಲಿ ಇದಕ್ಕೆ ನಂಬಿಕಾರ್ಹ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಇದು ನನ್ನ ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ, ಅಥವಾ ಹವಾಮಾನ, ಯೋಜನೆ, ಮಂಡಿ ಬೆಲೆ ಅಥವಾ ಬೆಳೆ ಆರೈಕೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+            "meta": {
+              "intent": "fallback",
+              "inScope": false,
+              "sources": [],
+              "live": false,
+              "provider": "rules"
+            }
+          },
+          {
+            "id": "u-1796309133954",
+            "at": "2026-12-03T14:45:33.954Z",
+            "role": "user",
+            "text": "ಮಮ್ಮಿ ತಕ್ಕಾವ ನೀನು."
+          },
+          {
+            "id": "a-1796309134001",
+            "at": "2026-12-03T14:45:34.001Z",
+            "role": "assistant",
+            "text": "ನನ್ನ ಕೃಷಿ ಮಾಹಿತಿ ಮೂಲಗಳಲ್ಲಿ ಇದಕ್ಕೆ ನಂಬಿಕಾರ್ಹ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಇದು ನನ್ನ ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ, ಅಥವಾ ಹವಾಮಾನ, ಯೋಜನೆ, ಮಂಡಿ ಬೆಲೆ ಅಥವಾ ಬೆಳೆ ಆರೈಕೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+            "meta": {
+              "intent": "fallback",
+              "inScope": false,
+              "sources": [],
+              "live": false,
+              "provider": "rules"
+            }
+          },
+          {
+            "id": "u-1796309170460",
+            "at": "2026-12-03T14:46:10.460Z",
+            "role": "user",
+            "text": "ಟೊಮೆಟೊ ದ."
+          },
+          {
+            "id": "a-1796309170514",
+            "at": "2026-12-03T14:46:10.514Z",
+            "role": "assistant",
+            "text": "ನನ್ನ ಕೃಷಿ ಮಾಹಿತಿ ಮೂಲಗಳಲ್ಲಿ ಇದಕ್ಕೆ ನಂಬಿಕಾರ್ಹ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಇದು ನನ್ನ ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ, ಅಥವಾ ಹವಾಮಾನ, ಯೋಜನೆ, ಮಂಡಿ ಬೆಲೆ ಅಥವಾ ಬೆಳೆ ಆರೈಕೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+            "meta": {
+              "intent": "fallback",
+              "inScope": false,
+              "sources": [],
+              "live": false,
+              "provider": "rules"
+            }
+          },
+          {
+            "id": "u-1796309180667",
+            "at": "2026-12-03T14:46:20.667Z",
+            "role": "user",
+            "text": "ಕೆಜಿ ಒಂದು ಕೆಜಿ ಟೊಮೆಟೊ ರೇಟ್ ಎಷ್ಟು?"
+          },
+          {
+            "id": "a-1796309180725",
+            "at": "2026-12-03T14:46:20.725Z",
+            "role": "assistant",
+            "text": "ನನ್ನ ಕೃಷಿ ಮಾಹಿತಿ ಮೂಲಗಳಲ್ಲಿ ಇದಕ್ಕೆ ನಂಬಿಕಾರ್ಹ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ಇದು ನನ್ನ ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಸಂಪರ್ಕಿಸಿ, ಅಥವಾ ಹವಾಮಾನ, ಯೋಜನೆ, ಮಂಡಿ ಬೆಲೆ ಅಥವಾ ಬೆಳೆ ಆರೈಕೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+            "meta": {
+              "intent": "fallback",
+              "inScope": false,
+              "sources": [],
+              "live": false,
+              "provider": "rules"
+            }
+          }
+        ],
+        "createdAt": "2026-12-03T14:44:01.262Z"
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  }
+}

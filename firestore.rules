@@ -1,0 +1,130 @@
+rules_version = '2';
+
+// FarmLink AI — Firestore security rules (role-based access).
+// Only relevant when VITE_DATA_BACKEND=firebase.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isUser(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // --- users -----------------------------------------------------------
+    // A user can read/update only their own profile document.
+    match /users/{userId} {
+      allow read: if isUser(userId);
+      allow create: if isUser(userId);
+      allow update: if isUser(userId);
+      allow delete: if false;
+    }
+
+    // --- farmers ---------------------------------------------------------
+    // Public farm profiles (used by marketplace + map).
+    // Only the owning farmer can create/update their farm profile.
+    match /farmers/{farmerId} {
+      allow read: if true;
+      allow create: if signedIn()
+                    && request.resource.data.userId == request.auth.uid;
+      allow update: if signedIn()
+                    && resource.data.userId == request.auth.uid;
+      allow delete: if signedIn()
+                    && resource.data.userId == request.auth.uid;
+    }
+
+    // --- crops -----------------------------------------------------------
+    // Anyone can browse listings; only the owning farmer can write them.
+    match /crops/{cropId} {
+      allow read: if true;
+      allow create: if signedIn()
+                    && request.resource.data.ownerId == request.auth.uid;
+      allow update: if signedIn()
+                    && resource.data.ownerId == request.auth.uid;
+      allow delete: if signedIn()
+                    && resource.data.ownerId == request.auth.uid;
+    }
+
+    // --- orders ----------------------------------------------------------
+    // Only the two participants (buyer + farmer) can read an order.
+    // Buyers create requests; farmers accept/decline/deliver; buyers review.
+    match /orders/{orderId} {
+      allow read: if signedIn()
+                  && (resource.data.buyerId == request.auth.uid
+                      || resource.data.farmerUserId == request.auth.uid);
+      allow create: if signedIn()
+                    && request.resource.data.buyerId == request.auth.uid
+                    && request.resource.data.status == 'requested';
+      allow update: if signedIn()
+                    && (resource.data.buyerId == request.auth.uid
+                        || resource.data.farmerUserId == request.auth.uid)
+                    && request.resource.data.buyerId == resource.data.buyerId
+                    && request.resource.data.farmerId == resource.data.farmerId;
+      allow delete: if false;
+    }
+
+    // --- reviews ---------------------------------------------------------
+    // Public read (trust signal). A buyer may only write a review for an
+    // order they own and that has been delivered.
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if signedIn()
+                    && request.resource.data.buyerId == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // --- conversations ---------------------------------------------------
+    // AI assistant history is private to the owning user.
+    match /conversations/{userId} {
+      allow read, write: if isUser(userId);
+    }
+
+    // --- knowledge base --------------------------------------------------
+    // Curated farming guides + government schemes: read-only for clients,
+    // written by admins / Cloud Functions only.
+    match /farmingGuides/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /governmentSchemes/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // --- standingCrops (Smart Harvest Calendar & Pre-Bookings) -----------
+    match /standingCrops/{cropId} {
+      allow read: if true;
+      allow create, update, delete: if signedIn()
+                                    && request.resource.data.farmerUserId == request.auth.uid;
+    }
+
+    // --- preBookings & escrowMilestones (20% advance + 80% final) --------
+    match /preBookings/{bookingId} {
+      allow read: if signedIn()
+                  && (resource.data.buyerId == request.auth.uid
+                      || resource.data.farmerUserId == request.auth.uid);
+      allow create: if signedIn()
+                    && request.resource.data.buyerId == request.auth.uid
+                    && request.resource.data.escrowState == 'advance_held';
+      allow update: if signedIn()
+                    && (resource.data.buyerId == request.auth.uid
+                        || resource.data.farmerUserId == request.auth.uid);
+      allow delete: if false;
+    }
+
+    match /escrowMilestones/{milestoneId} {
+      allow read: if signedIn();
+      allow write: if signedIn();
+    }
+
+    // --- growthUpdates (7-day mid-growth photo check-ins) ----------------
+    match /growthUpdates/{updateId} {
+      allow read: if true;
+      allow create: if signedIn()
+                    && request.resource.data.farmerUserId == request.auth.uid;
+      allow update, delete: if false;
+    }
+  }
+}

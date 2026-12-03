@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  /* Design tokens (reference design system) */
+  --color-primary: #059669;
+  --color-primary-hover: #047857;
+  --color-secondary: #0f172a;
+  --color-accent: #f59e0b;
+  --color-danger: #ef4444;
+  --border-radius-card: 16px;
+  --border-radius-button: 12px;
+  --min-touch-target: 44px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream-100 text-forest-950 font-sans antialiased;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Kannada / Devanagari friendly rendering */
+:lang(kn) {
+  font-family: 'Noto Sans Kannada', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex min-h-touch items-center justify-center gap-2 rounded-button px-4 py-2.5 text-sm font-semibold
+           transition-all duration-200 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/30
+           disabled:cursor-not-allowed disabled:opacity-50 active:scale-[0.98];
+  }
+  .btn-primary {
+    @apply btn bg-brand-600 text-white shadow-soft hover:bg-brand-700;
+  }
+  .btn-accent {
+    @apply btn bg-accent text-ink shadow-soft hover:bg-accent-600;
+  }
+  .btn-ghost {
+    @apply btn border border-forest-200 bg-white/70 text-forest-800 hover:border-brand-400 hover:bg-white;
+  }
+  .btn-danger {
+    @apply btn bg-danger text-white hover:bg-danger-600;
+  }
+  .btn-sm {
+    @apply min-h-0 px-3 py-1.5 text-xs;
+  }
+
+  .card {
+    @apply rounded-card border border-forest-100 bg-white shadow-card;
+  }
+  .card-pad {
+    @apply p-5 sm:p-6;
+  }
+
+  .input {
+    @apply w-full min-h-touch rounded-button border border-forest-200 bg-white px-3.5 py-2.5 text-sm text-forest-950
+           placeholder:text-forest-950/40 focus:border-brand-500 focus:outline-none focus:ring-4
+           focus:ring-brand-500/15;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-forest-800/70;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold;
+  }
+
+  /* Exact verification badges from the reference design system */
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide;
+  }
+  .badge-emerald {
+    @apply badge bg-brand-100 text-brand-800;
+  }
+  .badge-blue {
+    @apply badge bg-blue-100 text-blue-800;
+  }
+  .badge-amber {
+    @apply badge bg-accent/20 text-amber-800;
+  }
+  .badge-slate {
+    @apply badge bg-ink/10 text-ink;
+  }
+  .badge-red {
+    @apply badge bg-danger/15 text-danger-600;
+  }
+
+  .section-title {
+    @apply font-display text-2xl font-extrabold tracking-tight text-forest-950 sm:text-3xl;
+  }
+  .muted {
+    @apply text-sm text-forest-950/60;
+  }
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(19, 74, 41, 0.25);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(19, 74, 41, 0.45);
+  background-clip: content-box;
+}
+
+/* Leaflet fixes */
+.leaflet-container {
+  font-family: inherit;
+  border-radius: 1.5rem;
+  z-index: 0;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes scanline {
+  0% { top: 0%; opacity: 0.8; }
+  50% { top: 95%; opacity: 1; }
+  100% { top: 0%; opacity: 0.8; }
+}
+.animate-scan {
+  animation: scanline 2.5s infinite linear;
+}
